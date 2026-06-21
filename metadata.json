@@ -1,0 +1,8 @@
+{
+  "name": "Deriv Terminal PWA",
+  "description": "Elegant Real-Time Options Trading Terminal for Deriv API. Supports Demo and Real accounts with custom live market line charts and instant feedback.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
